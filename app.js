@@ -560,23 +560,13 @@ function renderSampleLossTable() {
   const valLoss = AppState.lossHistory.val;
 
   if (trainLoss.length === 0) {
-    // Initial benchmark preview before training
-    const checkpoints = [1, 10, 20, 30, 40, 50, 60];
-    const dummyRows = checkpoints.map((ep, idx) => {
-      const tL = (0.85 * Math.exp(-idx * 0.45) + 0.02).toFixed(4);
-      const vL = (0.92 * Math.exp(-idx * 0.42) + 0.03).toFixed(4);
-      const diff = idx === 0 ? "-" : `-${(0.85 * Math.exp(-(idx - 1) * 0.45) - tL).toFixed(3)}`;
-      return `
-        <tr>
-          <td>Epoch ${ep}</td>
-          <td>${tL}</td>
-          <td>${vL}</td>
-          <td>${diff}</td>
-          <td><span class="loss-status-tag ${idx === checkpoints.length - 1 ? 'converged' : 'initial'}">${idx === checkpoints.length - 1 ? 'Target' : 'Checkpoint'}</span></td>
-        </tr>
-      `;
-    });
-    tbody.innerHTML = dummyRows.join("");
+    tbody.innerHTML = `
+      <tr>
+        <td colspan="5" style="text-align:center;color:var(--muted);">
+          No epochs recorded yet — press Start Training to view live loss checkpoints.
+        </td>
+      </tr>
+    `;
     return;
   }
 
