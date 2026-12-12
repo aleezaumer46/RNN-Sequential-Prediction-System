@@ -4,6 +4,16 @@ A modern, responsive, frontend-only machine learning demonstration web applicati
 
 ---
 
+## 📸 Screenshots
+
+### Interactive Hero & Recurrent Signal Flow
+![RNN Hero Dashboard](images/hero-dashboard.png)
+
+### Live Client-Side Training Simulation & Real-Time Convergence
+![RNN Training & Forecast](images/training-forecast.png)
+
+---
+
 ## 🌟 Key Features & Sections
 
 The application implements all 10 main sections required by the project specification:
@@ -109,9 +119,10 @@ Clicking any stage dynamically displays its input artifacts, mathematical transf
 
 ## 🚀 How to Run Locally
 
-1. Open a terminal in the project directory:
+1. Clone the repository and open its directory:
    ```bash
-   cd "d:/Deep Learning/DL Projects/RNN"
+   git clone https://github.com/aleezaumer46/RNN-Sequential-Prediction-System.git
+   cd RNN-Sequential-Prediction-System
    ```
 2. Start a local HTTP server:
    ```bash
